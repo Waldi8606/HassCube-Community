@@ -1,7 +1,7 @@
 {
   "domain": "pracownia_domu",
   "name": "HassCube",
-  "version": "1.0.21",
+  "version": "1.0.23",
   "config_flow": true,
   "integration_type": "service",
   "dependencies": [
