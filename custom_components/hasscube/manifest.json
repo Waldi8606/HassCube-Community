@@ -1,7 +1,7 @@
 {
-  "domain": "pracownia_domu",
+  "domain": "hasscube",
   "name": "HassCube",
-  "version": "1.0.32",
+  "version": "1.0.36",
   "config_flow": true,
   "integration_type": "service",
   "dependencies": [
@@ -18,9 +18,9 @@
   ],
   "iot_class": "local_push",
   "documentation": "https://hasscube.com/#start",
-  "issue_tracker": "https://github.com/Waldi8606/HassCube-Community/issues",
   "after_dependencies": [
     "mobile_app",
     "stream"
-  ]
+  ],
+  "issue_tracker": "https://github.com/Waldi8606/HassCube-Community/issues"
 }
