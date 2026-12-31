@@ -1,7 +1,7 @@
 {
   "domain": "hasscube",
   "name": "HassCube",
-  "version": "1.0.80",
+  "version": "1.0.83",
   "config_flow": true,
   "integration_type": "service",
   "dependencies": [
